@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Funds Checker</string>
+    <string name="fund_symbol_hint">Enter fund symbol (e.g., SPY, QQQ)</string>
+    <string name="check_fund">Check Fund</string>
+    <string name="enter_fund_symbol_message">Enter a fund symbol and tap "Check Fund" to get information</string>
+    <string name="loading">Loading fund information...</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_invalid_symbol">Invalid fund symbol. Please try again.</string>
+    <string name="error_general">An error occurred. Please try again.</string>
+</resources>
